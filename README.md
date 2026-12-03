@@ -16,3 +16,4 @@
 
 ## Автор
 Белоносова Анна Николаевна, ВЕБ-25-1
+https://annabelon09.github.io/my_magaz/  -pages
